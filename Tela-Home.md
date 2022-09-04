@@ -5,6 +5,6 @@ Nesta Tela é possível ver os agendamentos em cada sala através de um calendá
 Adaptação da tela para o Mobile
 
 ![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Home%20Mobile.jpeg)
-![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Home%20Mobile2jpeg)
+![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Home%20Mobile2.jpeg)
 
 
