@@ -10,6 +10,6 @@ Adaptação da tela para Mobile, o relatório ganha uma barra de rolagem para o 
 
 Ao clicar no nome em negrito de para quem foi agendado, é possível editar o agendamento nesta tela.
 
-
-
+![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Editar%20Agendamento.jpeg)
+![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Editar%20Agendamento2.jpeg)
 
