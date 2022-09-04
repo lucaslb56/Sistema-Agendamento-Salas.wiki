@@ -8,4 +8,4 @@ Adaptação da tela para mobile
 
 Ao clicar em editar, esta tela será exibida.
 
-
+![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Editar%20Usuario.jpeg)
