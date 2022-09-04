@@ -3,4 +3,9 @@ Nesta tela o úsuario pode gerar um relatório de agendamentos usando de alguns 
 ![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Relatorio%20Desktop.jpeg)
 ![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Relatorio%20Desktop2.jpeg)
 
+Adaptação da tela para Mobile, o relatório ganha uma barra de rolagem para o lado.
+
+![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Relatorio%20Mobile.jpeg)
+![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Relatorio%20Mobile2.jpeg)
+
 
