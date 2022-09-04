@@ -8,4 +8,8 @@ Adaptação da tela para Mobile, o relatório ganha uma barra de rolagem para o 
 ![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Relatorio%20Mobile.jpeg)
 ![](https://github.com/lucaslb56/Sistema-Agendamento-Salas/blob/main/Tela%20Relatorio%20Mobile2.jpeg)
 
+Ao clicar no nome em negrito de para quem foi agendado, é possível editar o agendamento nesta tela.
+
+
+
 
